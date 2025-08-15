@@ -10,14 +10,15 @@
     <header>
         <nav>
             <a href="index.html" class="logo">ComfyTops</a>
-            <div class="nav-links">
+            <div class="nav-links" id="main-nav">
                 <ul>
+                    <li><a href="index.html">Home</a></li>
                     <li><a href="index.html#products">Products</a></li>
                     <li><a href="about.html">About</a></li>
                     <li><a href="contact.html">Contact</a></li>
                 </ul>
             </div>
-            <button class="hamburger" aria-label="Open navigation menu">
+            <button class="hamburger" aria-label="Open navigation menu" aria-controls="main-nav" aria-expanded="false">
                 <span class="bar"></span>
                 <span class="bar"></span>
                 <span class="bar"></span>
@@ -39,10 +40,48 @@
         </section>
     </main>
 
-    <footer id="contact">
-        <p>&copy; 2025 ComfyTops. All rights reserved.</p>
-        <p>Contact us: <a href="mailto:support@comfytops.com">support@comfytops.com</a></p>
+    <footer>
+        <div class="footer-container">
+            <div class="footer-column about-us">
+                <h3>About ComfyTops</h3>
+                <p>We're dedicated to improving your sleep with high-quality, affordable mattress toppers. Sleep better, live better.</p>
+            </div>
+            <div class="footer-column quick-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html#products">Products</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-column newsletter">
+                <h3>Newsletter</h3>
+                <p>Sign up for news, special offers, and sleep tips.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Your email address" required>
+                    <button type="submit" class="cta-button">Subscribe</button>
+                </form>
+            </div>
+            <div class="footer-column social-media">
+                <h3>Follow Us</h3>
+                <div class="social-icons">
+                    <a href="#" aria-label="Facebook">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.04c-5.52 0-10 4.48-10 10s4.48 10 10 10 10-4.48 10-10-4.48-10-10-10zm2.24 10.95h-1.61v4.89h-2.27v-4.89h-1.11v-1.93h1.11v-1.39c0-1.12.68-1.73 1.73-1.73h1.4v1.93h-.98c-.55 0-.65.26-.65.64v1.55h1.64l-.23 1.93z"></path></svg>
+                    </a>
+                    <a href="#" aria-label="Instagram">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2c-2.72 0-3.06.01-4.12.06-1.06.05-1.79.22-2.42.46-.65.25-1.23.59-1.77 1.14-.55.55-.89 1.12-1.14 1.77-.24.63-.41 1.36-.46 2.42-.05 1.06-.06 1.4-.06 4.12s.01 3.06.06 4.12c.05 1.06.22 1.79.46 2.42.25.65.59 1.23 1.14 1.77.55.55 1.12.89 1.77 1.14.63.24 1.36.41 2.42.46 1.06.05 1.4.06 4.12.06s3.06-.01 4.12-.06c1.06-.05 1.79-.22 2.42-.46.65-.25 1.23-.59 1.77-1.14.55-.55.89-1.12-1.14-1.77.24-.63-.41-1.36-.46-2.42.05-1.06.06-1.4.06-4.12s-.01-3.06-.06-4.12c-.05-1.06-.22-1.79-.46-2.42-.25-.65-.59-1.23-1.14-1.77-.55-.55-1.12-.89-1.77-1.14-.63-.24-1.36-.41-2.42-.46-1.06-.05-1.4-.06-4.12-.06zm0 1.9c2.65 0 2.96.01 4.01.06 1.02.05 1.5.21 1.8.34.41.16.7.35.99.64.29.29.48.58.64.99.13.3.29.78.34 1.8.05 1.05.06 1.36.06 4.01s-.01 2.96-.06 4.01c-.05 1.02-.21 1.5-.34 1.8-.16.41-.35.7-.64.99-.29.29-.58.48-.99.64-.3.13-.78.29-1.8.34-1.05.05-1.36.06-4.01.06s-2.96-.01-4.01-.06c-1.02-.05-1.5-.21-1.8-.34-.41-.16-.7-.35-.99-.64-.29-.29-.48-.58-.64-.99-.13-.3-.29-.78-.34-1.8-.05-1.05-.06-1.36-.06-4.01s.01-2.96.06-4.01c.05-1.02.21-1.5.34-1.8.16-.41.35-.7.64-.99.29.29.58.48.99-.64.3-.13.78-.29 1.8-.34 1.05-.05 1.36-.06 4.01-.06zm0 2.9c-2.31 0-4.18 1.88-4.18 4.18s1.88 4.18 4.18 4.18 4.18-1.88 4.18-4.18-1.87-4.18-4.18-4.18zm0 6.8c-1.44 0-2.61-1.17-2.61-2.61s1.17-2.61 2.61-2.61 2.61 1.17 2.61 2.61-1.17 2.61-2.61 2.61zm3.22-6.95c-.53 0-.96.43-.96.96s.43.96.96.96.96-.43.96-.96-.43-.96-.96-.96z"></path></svg>
+                    </a>
+                    <a href="#" aria-label="Twitter">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M22.46 6c-.8.35-1.65.58-2.5.68.9-.54 1.6-1.4 1.92-2.42-.85.5-1.8.87-2.82 1.08C18.25 4.4 17.07 4 15.8 4c-2.4 0-4.35 1.95-4.35 4.35 0 .34.04.67.11.98C8.2 9.06 5.2 7.4 3.12 4.9c-.3.52-.47 1.13-.47 1.78 0 1.5.76 2.82 1.92 3.6- .7-.02-1.37-.2-1.95-.53v.05c0 2.1 1.5 3.85 3.5 4.25-.36.1-.75.15-1.15.15-.28 0-.55-.03-.81-.08.55 1.72 2.15 2.97 4.05 3-1.5.98-3.37 1.56-5.42 1.56-.35 0-.7-.02-1.04-.06 1.94 1.25 4.25 1.98 6.75 1.98 8.1 0 12.55-6.72 12.55-12.55 0-.19 0-.38-.01-.57.86-.62 1.6-1.4 2.2-2.28z"></path></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 ComfyTops. All rights reserved.</p>
+        </div>
     </footer>
-    <script src="js/main.js"></script>
+    <script src="js/main.js" defer></script>
 </body>
 </html>
